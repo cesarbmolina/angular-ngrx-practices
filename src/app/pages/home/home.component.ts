@@ -10,6 +10,7 @@ import { LoadUsers } from 'src/app/store/users/users.actions';
 import { RepositoryService } from 'src/app/services/repository.service';
 
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss']
